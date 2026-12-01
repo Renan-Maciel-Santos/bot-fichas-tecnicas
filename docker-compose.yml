@@ -80,7 +80,7 @@ services:
     #
     # Pinada em release estável, pelo mesmo motivo do n8n: pull silencioso
     # troca versão e roda migration.
-    image: evoapicloud/evolution-api:v2.3.7
+    image: evoapicloud/evolution-api:v2.3.8
     container_name: bot_fichas_evolution
     restart: unless-stopped
     environment:
