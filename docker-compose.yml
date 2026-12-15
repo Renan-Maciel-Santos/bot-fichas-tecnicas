@@ -3,7 +3,7 @@ services:
     # Versão do pgvector fixada: a tag `pg16` sozinha acompanha a última
     # e um pull silencioso trocaria a extensão. O Dependabot propõe as
     # atualizações (.github/dependabot.yml).
-    image: pgvector/pgvector:0.8.7-pg16
+    image: pgvector/pgvector:1.0.0-pg16
     container_name: bot_fichas_postgres
     restart: unless-stopped
     environment:
